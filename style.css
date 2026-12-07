@@ -97,3 +97,8 @@ nav [data-page="catalog"] { --nav-icon-color: #83b9ff; }
 nav [data-page="portfolio"] { --nav-icon-color: #c6a1ff; }
 nav [data-page="new"] { --nav-icon-color: #73deb1; }
 nav [data-page="backup"] { --nav-icon-color: #ffc17a; }
+nav [data-page="settings"] { --nav-icon-color: #83d9df; }
+:root[data-text-size="large"] { font-size: 112.5%; }
+:root[data-text-size="extra-large"] { font-size: 125%; }
+.settings-panel { max-width: 38rem; }
+.settings-panel select { width: 100%; max-width: 18rem; }
