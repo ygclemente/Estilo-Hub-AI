@@ -76,3 +76,24 @@ body{background:var(--bg);background-image:none} .asidefoot{margin-top:auto}.mar
 @media (prefers-reduced-motion: reduce) {
   .card, .filters.filters-accent button[data-accent] { transition: none !important; }
 }
+
+nav button {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+nav .nav-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--nav-icon-color);
+}
+nav [data-page="catalog"] { --nav-icon-color: #83b9ff; }
+nav [data-page="portfolio"] { --nav-icon-color: #c6a1ff; }
+nav [data-page="new"] { --nav-icon-color: #73deb1; }
+nav [data-page="backup"] { --nav-icon-color: #ffc17a; }
