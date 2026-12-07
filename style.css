@@ -121,3 +121,18 @@ nav [data-page="settings"] { --nav-icon-color: #83d9df; }
 [data-theme="light"] .card .tile { background: var(--tint); color: color-mix(in srgb, var(--accent) 60%, #172033); }
 [data-theme="light"] .hero { background: var(--solid); color: var(--ink); }
 [data-theme="light"] :focus-visible { outline-color: #315ed4; }
+
+body { display: flex; flex-direction: column; }
+main { flex: 1; min-height: 0; }
+.site-footer {
+  margin-left: 240px;
+  padding: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.5;
+  text-align: center;
+}
+@media (max-width: 800px) {
+  .site-footer { margin-left: 0; }
+}
