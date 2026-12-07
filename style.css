@@ -42,7 +42,7 @@ body{background:var(--bg);background-image:none} .asidefoot{margin-top:auto}.mar
 
 /* A cor percorre a própria borda arredondada, inclusive nos cantos. */
 .card,
-:root[data-theme=dark] .filters.filters-accent button[data-accent] {
+:root[data-theme] .filters.filters-accent button[data-accent] {
   --outline-fill: var(--surface);
   --outline-accent: var(--accent, #8e8e8e);
   border: 1px solid transparent;
@@ -54,18 +54,18 @@ body{background:var(--bg);background-image:none} .asidefoot{margin-top:auto}.mar
               transform .18s ease, box-shadow .18s ease;
 }
 
-:root[data-theme=dark] .filters.filters-accent button[data-accent] {
+:root[data-theme] .filters.filters-accent button[data-accent] {
   --outline-fill: var(--field);
   color: var(--ink);
 }
 
-:root[data-theme=dark] .filters.filters-accent button.active[data-accent] {
-  --outline-fill: #393939;
-  color: #fff;
+:root[data-theme] .filters.filters-accent button.active[data-accent] {
+  --outline-fill: var(--filter-selected, #393939);
+  color: var(--filter-selected-ink, #fff);
 }
 
-:root[data-theme=dark] .filters.filters-accent button[data-accent]:hover {
-  --outline-fill: #303030;
+:root[data-theme] .filters.filters-accent button[data-accent]:hover {
+  --outline-fill: var(--filter-hover, #303030);
 }
 
 .card:is(:hover, :focus-visible),
@@ -102,3 +102,22 @@ nav [data-page="settings"] { --nav-icon-color: #83d9df; }
 :root[data-text-size="extra-large"] { font-size: 125%; }
 .settings-panel { max-width: 38rem; }
 .settings-panel select { width: 100%; max-width: 18rem; }
+
+.settings-panel label + label { margin-top: 1rem; }
+
+:root[data-theme="light"] {
+  --surface: #fff;
+  --field: #fff;
+  --glass: #fafbfd;
+  --filter-selected: #dce7fd;
+  --filter-selected-ink: #193969;
+  --filter-hover: #e8effa;
+}
+[data-theme="light"] nav .nav-icon { color: color-mix(in srgb, var(--nav-icon-color) 62%, #0e1726); }
+[data-theme="light"] .primary { background: #273b59; color: white; border-color: #273b59; }
+[data-theme="light"] .status { background: var(--wash); }
+[data-theme="light"] .card .muted { color: var(--muted); }
+[data-theme="light"] .openhint { color: var(--ink); }
+[data-theme="light"] .card .tile { background: var(--tint); color: color-mix(in srgb, var(--accent) 60%, #172033); }
+[data-theme="light"] .hero { background: var(--solid); color: var(--ink); }
+[data-theme="light"] :focus-visible { outline-color: #315ed4; }
